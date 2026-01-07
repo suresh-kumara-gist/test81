@@ -2,7 +2,7 @@ backend:
   name: github
   repo: suresh-kumara-gist/test81
   base_url: https://suresh-issue-82.dcycleproject.org
-  auth_endpoint: /auth/github/repo/69557418df31b27a0c7832ab
+  auth_endpoint: /auth/github/repo/695e260ccf43ed317a80e8ab
   branch: main
 media_folder: static/uploads
 public_folder: /uploads
